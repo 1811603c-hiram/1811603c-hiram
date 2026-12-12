@@ -6,7 +6,7 @@ Me interesa utilizar la programación, las matemáticas, la estadística y el an
 
 Actualmente, mi enfoque está en la Ciencia de Datos, el análisis de información financiera, los métodos cuantitativos y el desarrollo de software.
 
-Me gusta trabajar en proyectos que combinan fundamentos matemáticos, análisis estadístico e implementación práctica mediante herramientas computacionales.
+Me gusta trabajar en proyectos que combinan fundamentos matemáticos, análisis estadístico e implementación práctica mediante herramientas computacionales
 
 ---
 
